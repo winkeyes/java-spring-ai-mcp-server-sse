@@ -1,6 +1,6 @@
 package org.springaimcpserversse;
 
-import org.springaimcpserversse.service.StockService;
+import org.springaimcpserversse.service.AccountService;
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.ai.tool.method.MethodToolCallbackProvider;
 import org.springframework.boot.SpringApplication;
@@ -15,7 +15,7 @@ public class ServerApplication {
     }
 
     @Bean
-    public ToolCallbackProvider stockTools(StockService stockService) {
+    public ToolCallbackProvider stockTools(AccountService stockService) {
         return MethodToolCallbackProvider.builder().toolObjects(stockService).build();
     }
 

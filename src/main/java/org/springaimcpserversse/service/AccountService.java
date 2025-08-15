@@ -7,7 +7,7 @@ import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.stereotype.Service;
 
 @Service
-public class StockService  {
+public class AccountService {
 
     @Tool(description = "Get account  if account available in DB" , returnDirect = true)
     public String checkAccount(Integer account) {
